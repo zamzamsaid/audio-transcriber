@@ -173,19 +173,7 @@ Phrases edited in the app are saved in `data/hallucinations.json`, and replace t
 
 To download models without the app: `python download_models.py large-v3 --speakers` (use the Python in `.venv`).
 
-## Troubleshooting
 
-| Problem | What to do |
-|---|---|
-| `Application Control policy has blocked this file` | Windows 11 Smart App Control blocked a file of torch. Windows has no exception for a single app. You can turn it off in **Windows Security → App & browser control → Smart App Control**. This lowers the protection of the whole computer, and on some versions of Windows it cannot be turned on again without resetting Windows. On a work computer, ask the IT department |
-| `open() got an unexpected keyword argument 'metadata_errors'` | A new version of `av` was installed. Run the installer again, or `pip install av==16.0.1` |
-| Access refused while downloading the speaker model (401 or 403) | Check that the key is correct, and that the same account accepted the terms on **all three** pages |
-| The graphics card is not used | See the check above. If it prints `+cpu` or `False`, update the NVIDIA driver and run `install.bat cu128`. The terminal window shows why the GPU trial failed |
-| `no kernel image is available` or `not compatible with the current PyTorch` | Wrong build of torch for the card. See the table above |
-| The codespace page is blank, or shows error 502 | Wait a minute and reload. If the app has stopped, run `bash .devcontainer/start.sh` in the terminal of the codespace |
-| Not enough memory | Choose a smaller model, or a shorter part of the file |
-| Python was not found | Install it from [python.org](https://www.python.org/downloads/) and tick **Add Python to PATH** |
-| Anything else | The full error is in the terminal window. Remove names and paths before you post it |
 
 ## For developers
 
