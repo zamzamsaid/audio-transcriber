@@ -194,6 +194,3 @@ The colors and right-to-left layout depend on Streamlit's page structure. Test t
 
 Whisper can mishear names, numbers and dialects, and speaker separation is less accurate when people talk over each other. Review the text before relying on it. Get people's consent before recording them.
 
-## License
-
-[MIT](LICENSE). Libraries and models have their own licenses: see [THIRD_PARTY.md](THIRD_PARTY.md).
