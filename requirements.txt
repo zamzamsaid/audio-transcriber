@@ -1,0 +1,19 @@
+# Direct dependencies, pinned. Exact versions of everything else: constraints.txt
+streamlit==1.69.0
+faster-whisper==1.2.1
+ctranslate2==4.9.4
+pyannote.audio==4.0.4
+
+# torch, torchaudio and torchcodec must match each other.
+# The installer picks the CPU or the CUDA build; see README.
+torch==2.8.0
+torchaudio==2.8.0
+torchcodec==0.7.0
+
+# faster-whisper 1.2.1 passes "metadata_errors" to av.open(). PyAV 19 removed it.
+av==16.0.1
+
+imageio-ffmpeg==0.8.2
+python-dotenv==1.2.4
+huggingface-hub==2.8.0
+numpy>=2.2,<2.6

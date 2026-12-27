@@ -1,0 +1,16 @@
+{
+  "default_ui_language": "ar",
+  "default_recording_language": "auto",
+  "default_model": "large-v3",
+  "save_history": true,
+  "history_max": 100,
+  "min_avg_logprob": -1.0,
+  "min_turn_seconds": 0.5,
+  "merge_gap_seconds": 1.5,
+  "upload_types": ["mp3", "wav", "m4a", "mp4"],
+  "models": {
+    "small": { "size_gb": 0.5, "beam_size": 1 },
+    "medium": { "size_gb": 1.5, "beam_size": 3 },
+    "large-v3": { "size_gb": 3.1, "beam_size": 5 }
+  }
+}
